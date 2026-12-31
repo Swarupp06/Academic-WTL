@@ -1,0 +1,729 @@
+/* =====================================================================
+   SWARUP MOBILE'S - EXTERNAL STYLESHEET
+   Visual System: Graphite Black, Deep Charcoal, Electric Lime, Warm White
+   Pure HTML5 & CSS3 (No Frameworks, No JavaScript)
+   ===================================================================== */
+
+:root {
+    --bg-graphite: #17191C;
+    --bg-charcoal: #22252A;
+    --accent-lime: #B8F34A;
+    --bg-warm-white: #F5F3ED;
+    --bg-surface: #FFFFFF;
+    --bg-alt-band: #ECEAE3;
+    --text-primary: #17191C;
+    --text-secondary: #777B82;
+    --text-on-dark: #F5F3ED;
+    --text-on-dark-muted: #B8BCC2;
+    --border-soft: #DADBD5;
+    --border-dark: #30343B;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --transition-smooth: 0.25s ease;
+}
+
+/* 1. Reset & Base Typography */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--bg-warm-white);
+    color: var(--text-primary);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+/* 2. Header & Navigation */
+.site-header-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--bg-graphite);
+    border-bottom: 1px solid var(--border-dark);
+}
+
+.site-header-inner {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+header h1 {
+    font-size: 1.55rem;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--text-on-dark);
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 6px 0;
+    position: relative;
+    transition: color var(--transition-smooth);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-lime);
+    transition: width var(--transition-smooth);
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: var(--accent-lime);
+    outline: none;
+}
+
+nav a:hover::after,
+nav a:focus-visible::after {
+    width: 100%;
+}
+
+/* 3. Section Rhythm & Headings */
+section {
+    scroll-margin-top: 88px;
+}
+
+.content-band {
+    background-color: var(--bg-warm-white);
+    padding: 84px 0;
+}
+
+.content-band-alt {
+    background-color: var(--bg-alt-band);
+    border-top: 1px solid var(--border-soft);
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.section-title {
+    font-size: clamp(1.65rem, 2.6vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin-bottom: 32px;
+}
+
+.section-title-light {
+    color: var(--text-on-dark);
+}
+
+/* 4. Homepage Hero Section */
+.hero-band {
+    background-color: var(--bg-graphite);
+    color: var(--text-on-dark);
+    padding: 64px 0 84px;
+    border-bottom: 1px solid var(--border-dark);
+}
+
+.hero-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.hero-copy {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 32px;
+    align-items: end;
+}
+
+.hero-copy h2 {
+    font-size: clamp(2rem, 3.8vw, 3.1rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    color: var(--text-on-dark);
+}
+
+.brand-nowrap {
+    white-space: nowrap;
+}
+
+.hero-lead {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: var(--text-on-dark-muted);
+    max-width: 46ch;
+    justify-self: end;
+    border-left: 2px solid var(--accent-lime);
+    padding-left: 20px;
+}
+
+.hero-media {
+    width: 100%;
+    background-color: #06111F;
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.hero-media img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* 5. Featured Smartphones Section */
+.section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-soft);
+    margin-bottom: 36px;
+}
+
+.section-header .section-title {
+    margin-bottom: 0;
+}
+
+.brand-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+}
+
+.brand-list li {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.02em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-list li::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background-color: var(--bg-graphite);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.collection-heading {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.product-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: border-color var(--transition-smooth), transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.product-card:hover {
+    border-color: var(--bg-graphite);
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(23, 25, 28, 0.08);
+}
+
+.product-image-frame {
+    height: 300px;
+    padding: 28px;
+    background-color: var(--bg-surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-image-frame img {
+    width: auto;
+    height: 236px;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.product-card:hover .product-image-frame img {
+    transform: scale(1.04);
+}
+
+.product-name {
+    padding: 18px 22px;
+    border-top: 1px solid var(--border-soft);
+    background-color: var(--bg-warm-white);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-align: center;
+    letter-spacing: -0.01em;
+}
+
+/* 6. Mobile Comparison Table */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    background-color: var(--bg-surface);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+    font-variant-numeric: tabular-nums;
+}
+
+.comparison-table thead th {
+    background-color: var(--bg-charcoal);
+    color: var(--text-on-dark);
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 20px 24px;
+    text-align: left;
+    border-bottom: 3px solid var(--accent-lime);
+}
+
+.comparison-table thead th:last-child {
+    text-align: right;
+}
+
+.comparison-table tbody td {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-soft);
+    color: var(--text-primary);
+    font-size: 0.98rem;
+}
+
+.comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background-color: #FAF9F5;
+}
+
+.comparison-table tbody tr {
+    transition: background-color var(--transition-smooth);
+}
+
+.comparison-table tbody tr:hover {
+    background-color: #F0F5E6;
+}
+
+.model-cell {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.price-cell {
+    text-align: right;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+/* 7. Customer Enquiry Form */
+.form-card {
+    width: 100%;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+}
+
+.enquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-primary);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 16px;
+    background-color: var(--bg-warm-white);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    transition: border-color var(--transition-smooth), background-color var(--transition-smooth);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group select {
+    height: 48px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--text-secondary);
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: var(--text-secondary);
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-actions {
+    padding-top: 6px;
+}
+
+input[type="submit"] {
+    background-color: var(--bg-graphite);
+    color: var(--text-on-dark);
+    border: 1px solid var(--bg-graphite);
+    border-radius: var(--radius-sm);
+    padding: 14px 32px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    transition: background-color var(--transition-smooth), color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus-visible {
+    background-color: var(--accent-lime);
+    color: var(--bg-graphite);
+    border-color: var(--accent-lime);
+    outline: none;
+}
+
+/* 8. Multimedia Section (Featured Showcase Band) */
+.multimedia-band {
+    background-color: var(--bg-charcoal);
+    color: var(--text-on-dark);
+    padding: 88px 0;
+    border-top: 1px solid var(--border-dark);
+    border-bottom: 1px solid var(--border-dark);
+}
+
+.multimedia-band .section-title {
+    text-align: center;
+}
+
+.media-block {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.media-block-audio {
+    margin-bottom: 48px;
+}
+
+.media-heading {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent-lime);
+    margin-bottom: 16px;
+}
+
+.audio-frame {
+    background-color: var(--bg-graphite);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-md);
+    padding: 20px 24px;
+}
+
+.audio-frame audio {
+    display: block;
+    width: 100%;
+    height: 44px;
+}
+
+.video-frame {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #0E1013;
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.42);
+}
+
+.video-frame video {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 0 auto;
+    background-color: #0E1013;
+}
+
+/* 9. Iframe Section */
+.iframe-frame {
+    width: 100%;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-top: 3px solid var(--bg-graphite);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.iframe-frame iframe {
+    display: block;
+    width: 100%;
+    height: 460px;
+    border: 0;
+}
+
+/* 10. Footer */
+footer {
+    background-color: var(--bg-graphite);
+    color: var(--text-on-dark);
+    padding: 36px 0;
+    border-top: 1px solid var(--border-dark);
+}
+
+.footer-inner {
+    text-align: center;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: var(--text-on-dark-muted);
+    letter-spacing: 0.02em;
+}
+
+/* 11. Responsive Design */
+@media (max-width: 960px) {
+    .hero-copy {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .hero-lead {
+        justify-self: start;
+        max-width: 60ch;
+    }
+
+    .product-grid {
+        gap: 20px;
+    }
+
+    .product-image-frame {
+        height: 250px;
+        padding: 20px;
+    }
+
+    .product-image-frame img {
+        height: 205px;
+    }
+
+    .content-band,
+    .multimedia-band {
+        padding: 68px 0;
+    }
+
+    .iframe-frame iframe {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .site-header-inner {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px 20px;
+        gap: 14px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    section {
+        scroll-margin-top: 120px;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero-band {
+        padding: 48px 0 60px;
+    }
+
+    .form-card {
+        padding: 28px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .comparison-table thead th,
+    .comparison-table tbody td {
+        padding: 16px 18px;
+    }
+}
+
+@media (max-width: 680px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .product-image-frame {
+        height: 270px;
+        padding: 22px;
+    }
+
+    .product-image-frame img {
+        height: 224px;
+    }
+}
+
+@media (max-width: 560px) {
+    header h1 {
+        font-size: 1.32rem;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 0.82rem;
+    }
+
+    .content-band,
+    .multimedia-band {
+        padding: 52px 0;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+
+    .audio-frame {
+        padding: 16px;
+    }
+
+    .iframe-frame iframe {
+        height: 340px;
+    }
+
+    .comparison-table {
+        min-width: 0;
+    }
+
+    .comparison-table thead th,
+    .comparison-table tbody td {
+        padding: 12px 10px;
+        font-size: 0.82rem;
+    }
+
+    .brand-nowrap {
+        white-space: normal;
+    }
+}

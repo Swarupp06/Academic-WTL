@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Swarup Mobile's | Smartphone Store</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        ::selection {
+            background-color: #B8F34A;
+            color: #17191C;
+        }
+
+        h1 {
+            color: #B8F34A;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .section-title::before {
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background-color: #B8F34A;
+            margin-right: 12px;
+            vertical-align: middle;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 2px solid #B8F34A;
+            outline-offset: 2px;
+            border-color: #17191C;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website Header & Navigation -->
+    <div class="site-header-wrap">
+        <div class="site-header-inner">
+            <header>
+                <h1>Swarup Mobile's</h1>
+
+                <!-- Inline CSS Demonstration -->
+                <p style="color: #DADBD5; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.72rem; margin-top: 4px;">
+                    Your Destination for the Latest Smartphones!
+                </p>
+            </header>
+
+            <nav aria-label="Primary Navigation">
+                <a href="#home">Home</a>
+                <a href="#mobiles">Mobiles</a>
+                <a href="#comparison">Compare</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- Homepage Section -->
+        <section id="home" class="hero-band">
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <h2>Welcome to <span class="brand-nowrap">Swarup Mobile's</span></h2>
+
+                    <p class="hero-lead">
+                        Explore the latest smartphones from popular brands.
+                        Find your perfect mobile phone at Swarup Mobile's.
+                    </p>
+                </div>
+
+                <figure class="hero-media">
+                    <img src="images/banner.jpg"
+                         alt="Swarup Mobile's Smartphone Banner"
+                         width="1344"
+                         height="756">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Featured Smartphones Section -->
+        <section id="mobiles" class="content-band">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Smartphones</h2>
+
+                    <ul class="brand-list">
+                        <li>Apple iPhone</li>
+                        <li>Samsung Galaxy</li>
+                        <li>OnePlus Smartphones</li>
+                    </ul>
+                </div>
+
+                <h3 class="collection-heading">Our Mobile Collection</h3>
+
+                <div class="product-grid">
+                    <figure class="product-card">
+                        <div class="product-image-frame">
+                            <a href="images/iphone.jpg" target="_blank">
+                                <img src="images/iphone.jpg"
+                                     alt="Apple iPhone"
+                                     width="240"
+                                     height="260">
+                            </a>
+                        </div>
+                        <figcaption class="product-name">Apple iPhone</figcaption>
+                    </figure>
+
+                    <figure class="product-card">
+                        <div class="product-image-frame">
+                            <a href="images/samsung.jpg" target="_blank">
+                                <img src="images/samsung.jpg"
+                                     alt="Samsung Galaxy Smartphone"
+                                     width="240"
+                                     height="260">
+                            </a>
+                        </div>
+                        <figcaption class="product-name">Samsung Galaxy</figcaption>
+                    </figure>
+
+                    <figure class="product-card">
+                        <div class="product-image-frame">
+                            <a href="images/oneplus.jpg" target="_blank">
+                                <img src="images/oneplus.jpg"
+                                     alt="OnePlus Smartphone"
+                                     width="240"
+                                     height="260">
+                            </a>
+                        </div>
+                        <figcaption class="product-name">OnePlus Smartphones</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile Comparison Table -->
+        <section id="comparison" class="content-band content-band-alt">
+            <div class="container">
+                <h2 class="section-title">Mobile Comparison</h2>
+
+                <div class="table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Mobile Name</th>
+                                <th scope="col">RAM</th>
+                                <th scope="col">Storage</th>
+                                <th scope="col">Price</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td class="model-cell">iPhone</td>
+                                <td>8 GB</td>
+                                <td>128 GB</td>
+                                <td class="price-cell">&#8377;79,999</td>
+                            </tr>
+
+                            <tr>
+                                <td class="model-cell">Samsung Galaxy</td>
+                                <td>12 GB</td>
+                                <td>256 GB</td>
+                                <td class="price-cell">&#8377;69,999</td>
+                            </tr>
+
+                            <tr>
+                                <td class="model-cell">OnePlus</td>
+                                <td>12 GB</td>
+                                <td>256 GB</td>
+                                <td class="price-cell">&#8377;49,999</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Enquiry Form -->
+        <section id="contact" class="content-band">
+            <div class="container">
+                <h2 class="section-title">Customer Enquiry Form</h2>
+
+                <div class="form-card">
+                    <form class="enquiry-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="enquiry-name">Name:</label>
+                                <input id="enquiry-name" name="name" type="text" placeholder="Enter your name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="enquiry-email">Email:</label>
+                                <input id="enquiry-email" name="email" type="email" placeholder="Enter your email">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="enquiry-mobile">Mobile Number:</label>
+                                <input id="enquiry-mobile" name="mobile" type="tel" placeholder="Enter mobile number">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="enquiry-select">Select Mobile:</label>
+                                <select id="enquiry-select" name="model">
+                                    <option>iPhone</option>
+                                    <option>Samsung</option>
+                                    <option>OnePlus</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="enquiry-message">Message:</label>
+                            <textarea id="enquiry-message" name="message" placeholder="Enter your enquiry"></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <input type="submit" value="Submit Enquiry">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- HTML5 Multimedia Section -->
+        <section id="multimedia" class="multimedia-band">
+            <div class="container">
+                <h2 class="section-title section-title-light">Multimedia Section</h2>
+
+                <div class="media-block media-block-audio">
+                    <h3 class="media-heading">Audio</h3>
+
+                    <div class="audio-frame">
+                        <audio controls preload="metadata">
+                            <source src="media/sample.mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
+                    </div>
+                </div>
+
+                <div class="media-block media-block-video">
+                    <h3 class="media-heading">Video</h3>
+
+                    <div class="video-frame">
+                        <video controls preload="metadata">
+                            <source src="media/sample.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frame Using Iframe -->
+        <section class="content-band content-band-alt">
+            <div class="container">
+                <h2 class="section-title">Useful Website</h2>
+
+                <div class="iframe-frame">
+                    <iframe
+                        src="https://www.wikipedia.org"
+                        width="900"
+                        height="440"
+                        title="Wikipedia Website">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer>
+        <div class="container footer-inner">
+            <p>&copy; 2026 Swarup Mobile's. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
